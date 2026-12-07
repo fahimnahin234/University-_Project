@@ -1,0 +1,94 @@
+# 🏆 AIUB Sports Portal
+
+AIUB Sports Portal is a web-based sports tournament management platform designed for American International University–Bangladesh (AIUB).
+
+The system aims to simplify and automate sports tournament activities, including student registration, tournament management, match scheduling, payment tracking, and live match updates.
+
+## 🎯 Project Objectives
+
+- Centralized student authentication.
+- Streamlined tournament management.
+- Automated player registration and tracking.
+- Secure online payment processing.
+- Real-time match tracking and score updates.
+- Historical tournament records and Hall of Fame.
+- Improved transparency and efficiency.
+
+## ✨ Key Features
+
+### 👤 Player Features
+- Login using AIUB Microsoft Teams account.
+- Student profile management.
+- Browse and register for tournaments.
+- Make tournament payments.
+- Track payment status.
+- View live matches and scores.
+- View tournament history and achievements.
+- Access Hall of Fame.
+
+### 🛠️ Admin Features
+- Admin authentication.
+- Create, update, and delete tournaments.
+- Manage games and tournament categories.
+- View player registrations.
+- Approve or reject payments.
+- Manage live matches and update scores.
+- Publish tournament results.
+- Monitor tournament statistics.
+
+### ⚙️ Automated System Features
+- Automatic player grouping (Solo, Duo, Custom).
+- Duplicate registration prevention.
+- Registration deadline validation.
+- Automated registration status updates.
+- Real-time score synchronization.
+- Match notifications.
+- Automatic tournament archiving.
+
+## 🔐 Security Features
+
+- Microsoft Teams OAuth 2.0 authentication.
+- Role-based access control.
+- SQL injection prevention.
+- Secure payment transaction handling.
+- Data validation and integrity.
+
+## 💳 Payment Integration
+
+Planned payment integration includes:
+- Card Payment
+- Stripe
+- bKash
+
+## 📋 Project Information
+
+| Information | Details |
+|---|---|
+| Project Name | AIUB Sports Portal |
+| Course | Software Engineering |
+| University | AIUB |
+| Semester | Spring 2025-2026 |
+| Section | C |
+| Group | 02 |
+| Supervisor | Mahmudul Hasan |
+| Document | Software Requirement Specification (SRS) |
+
+## 👨‍💻 Project Team
+
+1. Aniruddha Bhadra Ayan
+2. MD. Fahim Intisar Nahin
+3. MD. Tanzimul Hasan
+4. Mithun Ghosh
+5. Musfique Uz Zaman Aryan
+
+## 📄 Documentation
+
+The Software Requirement Specification (SRS) document describes the project introduction, problem statement, objectives, scopes, use case diagram, user stories, functional requirements, and non-functional requirements.
+
+## 🚀 Project Goal
+
+To provide a centralized, secure, and efficient digital platform for managing AIUB sports tournaments while improving student engagement and simplifying administrative activities.
+
+---
+
+**Developed as a Group Project for Software Engineering — AIUB.**
