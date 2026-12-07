@@ -1,0 +1,217 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Project(C# )\\Parking Management\\Loginpage\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D513A278-4BD3-45A5-88E5-44F772694EB6}|Loginpage.csproj|d:\\project(c# )\\parking management\\loginpage\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D513A278-4BD3-45A5-88E5-44F772694EB6}|Loginpage.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D513A278-4BD3-45A5-88E5-44F772694EB6}|Loginpage.csproj|D:\\Project(C# )\\Parking Management\\Loginpage\\customerdashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D513A278-4BD3-45A5-88E5-44F772694EB6}|Loginpage.csproj|solutionrelative:customerdashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D513A278-4BD3-45A5-88E5-44F772694EB6}|Loginpage.csproj|D:\\Project(C# )\\Parking Management\\Loginpage\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D513A278-4BD3-45A5-88E5-44F772694EB6}|Loginpage.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D513A278-4BD3-45A5-88E5-44F772694EB6}|Loginpage.csproj|D:\\Project(C# )\\Parking Management\\Loginpage\\admindashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D513A278-4BD3-45A5-88E5-44F772694EB6}|Loginpage.csproj|solutionrelative:admindashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D513A278-4BD3-45A5-88E5-44F772694EB6}|Loginpage.csproj|D:\\Project(C# )\\Parking Management\\Loginpage\\registration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D513A278-4BD3-45A5-88E5-44F772694EB6}|Loginpage.csproj|solutionrelative:registration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D513A278-4BD3-45A5-88E5-44F772694EB6}|Loginpage.csproj|D:\\Project(C# )\\Parking Management\\Loginpage\\registration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D513A278-4BD3-45A5-88E5-44F772694EB6}|Loginpage.csproj|solutionrelative:registration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D513A278-4BD3-45A5-88E5-44F772694EB6}|Loginpage.csproj|D:\\Project(C# )\\Parking Management\\Loginpage\\customerdashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D513A278-4BD3-45A5-88E5-44F772694EB6}|Loginpage.csproj|solutionrelative:customerdashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D513A278-4BD3-45A5-88E5-44F772694EB6}|Loginpage.csproj|D:\\Project(C# )\\Parking Management\\Loginpage\\bookingslot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D513A278-4BD3-45A5-88E5-44F772694EB6}|Loginpage.csproj|solutionrelative:bookingslot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D513A278-4BD3-45A5-88E5-44F772694EB6}|Loginpage.csproj|D:\\Project(C# )\\Parking Management\\Loginpage\\admindashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D513A278-4BD3-45A5-88E5-44F772694EB6}|Loginpage.csproj|solutionrelative:admindashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D513A278-4BD3-45A5-88E5-44F772694EB6}|Loginpage.csproj|D:\\Project(C# )\\Parking Management\\Loginpage\\bookingslot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D513A278-4BD3-45A5-88E5-44F772694EB6}|Loginpage.csproj|solutionrelative:bookingslot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D513A278-4BD3-45A5-88E5-44F772694EB6}|Loginpage.csproj|D:\\Project(C# )\\Parking Management\\Loginpage\\bookregistration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D513A278-4BD3-45A5-88E5-44F772694EB6}|Loginpage.csproj|solutionrelative:bookregistration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D513A278-4BD3-45A5-88E5-44F772694EB6}|Loginpage.csproj|D:\\Project(C# )\\Parking Management\\Loginpage\\managerdashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D513A278-4BD3-45A5-88E5-44F772694EB6}|Loginpage.csproj|solutionrelative:managerdashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D513A278-4BD3-45A5-88E5-44F772694EB6}|Loginpage.csproj|D:\\Project(C# )\\Parking Management\\Loginpage\\managerdashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D513A278-4BD3-45A5-88E5-44F772694EB6}|Loginpage.csproj|solutionrelative:managerdashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "CustomerDashboard.cs [Design]",
+              "DocumentMoniker": "D:\\Project(C# )\\Parking Management\\Loginpage\\CustomerDashboard.cs",
+              "RelativeDocumentMoniker": "CustomerDashboard.cs",
+              "ToolTip": "C:\\Users\\Public\\C#\\Varsity Project - Copy\\Loginpage\\CustomerDashboard.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-18T18:59:51.089Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AdminDashboard.cs",
+              "DocumentMoniker": "D:\\Project(C# )\\Parking Management\\Loginpage\\AdminDashboard.cs",
+              "RelativeDocumentMoniker": "AdminDashboard.cs",
+              "ToolTip": "D:\\Project(C# )\\Parking Management\\Loginpage\\AdminDashboard.cs",
+              "RelativeToolTip": "AdminDashboard.cs",
+              "ViewState": "AgIAAIYAAAAAAAAAAAAUwJ8AAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T10:26:48.466Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "D:\\Project(C# )\\Parking Management\\Loginpage\\Form1.cs",
+              "RelativeDocumentMoniker": "Form1.cs",
+              "ToolTip": "D:\\Project(C# )\\Parking Management\\Loginpage\\Form1.cs [Design]",
+              "RelativeToolTip": "Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-18T19:04:33.29Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "D:\\Project(C# )\\Parking Management\\Loginpage\\Form1.cs",
+              "RelativeDocumentMoniker": "Form1.cs",
+              "ToolTip": "D:\\Project(C# )\\Parking Management\\Loginpage\\Form1.cs",
+              "RelativeToolTip": "Form1.cs",
+              "ViewState": "AgIAAC4AAAAAAAAAAAAqwD0AAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-18T19:04:46.257Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CustomerDashboard.cs",
+              "DocumentMoniker": "D:\\Project(C# )\\Parking Management\\Loginpage\\CustomerDashboard.cs",
+              "RelativeDocumentMoniker": "CustomerDashboard.cs",
+              "ToolTip": "D:\\Project(C# )\\Parking Management\\Loginpage\\CustomerDashboard.cs",
+              "RelativeToolTip": "CustomerDashboard.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACIAAABKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T18:21:53.446Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "BookingSlot.cs [Design]",
+              "DocumentMoniker": "D:\\Project(C# )\\Parking Management\\Loginpage\\BookingSlot.cs",
+              "RelativeDocumentMoniker": "BookingSlot.cs",
+              "ToolTip": "C:\\Users\\Public\\C#\\Varsity Project - Copy\\Loginpage\\BookingSlot.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-18T18:23:13.141Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Registration.cs",
+              "DocumentMoniker": "D:\\Project(C# )\\Parking Management\\Loginpage\\Registration.cs",
+              "RelativeDocumentMoniker": "Registration.cs",
+              "ToolTip": "D:\\Project(C# )\\Parking Management\\Loginpage\\Registration.cs",
+              "RelativeToolTip": "Registration.cs",
+              "ViewState": "AgIAACsAAAAAAAAAAAAqwCMAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T19:07:19.393Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Registration.cs [Design]",
+              "DocumentMoniker": "D:\\Project(C# )\\Parking Management\\Loginpage\\Registration.cs",
+              "RelativeDocumentMoniker": "Registration.cs",
+              "ToolTip": "C:\\Users\\Public\\C#\\Varsity Project - Copy\\Loginpage\\Registration.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-18T19:05:09.462Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "BookRegistration.cs [Design]",
+              "DocumentMoniker": "D:\\Project(C# )\\Parking Management\\Loginpage\\BookRegistration.cs",
+              "RelativeDocumentMoniker": "BookRegistration.cs",
+              "ToolTip": "C:\\Users\\Public\\C#\\Varsity Project - Copy\\Loginpage\\BookRegistration.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-18T18:59:42.764Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "AdminDashboard.cs [Design]",
+              "DocumentMoniker": "D:\\Project(C# )\\Parking Management\\Loginpage\\AdminDashboard.cs",
+              "RelativeDocumentMoniker": "AdminDashboard.cs",
+              "ToolTip": "C:\\Users\\Public\\C#\\Varsity Project - Copy\\Loginpage\\AdminDashboard.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-18T18:59:25.051Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "BookingSlot.cs",
+              "DocumentMoniker": "D:\\Project(C# )\\Parking Management\\Loginpage\\BookingSlot.cs",
+              "RelativeDocumentMoniker": "BookingSlot.cs",
+              "ToolTip": "D:\\Project(C# )\\Parking Management\\Loginpage\\BookingSlot.cs",
+              "RelativeToolTip": "BookingSlot.cs",
+              "ViewState": "AgIAACkAAAAAAAAAAAAwwEQAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T11:03:37.033Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ManagerDashboard.cs",
+              "DocumentMoniker": "D:\\Project(C# )\\Parking Management\\Loginpage\\ManagerDashboard.cs",
+              "RelativeDocumentMoniker": "ManagerDashboard.cs",
+              "ToolTip": "D:\\Project(C# )\\Parking Management\\Loginpage\\ManagerDashboard.cs",
+              "RelativeToolTip": "ManagerDashboard.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-18T19:04:59.694Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ManagerDashboard.cs [Design]",
+              "DocumentMoniker": "D:\\Project(C# )\\Parking Management\\Loginpage\\ManagerDashboard.cs",
+              "RelativeDocumentMoniker": "ManagerDashboard.cs",
+              "ToolTip": "C:\\Users\\Public\\C#\\Varsity Project - Copy\\Loginpage\\ManagerDashboard.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-18T19:04:58.144Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

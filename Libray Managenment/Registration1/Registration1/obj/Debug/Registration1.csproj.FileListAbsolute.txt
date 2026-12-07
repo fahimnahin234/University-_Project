@@ -1,0 +1,11 @@
+C:\Users\Public\C#\Friends Project\Registration1\Registration1\bin\Debug\Registration1.exe.config
+C:\Users\Public\C#\Friends Project\Registration1\Registration1\bin\Debug\Registration1.exe
+C:\Users\Public\C#\Friends Project\Registration1\Registration1\bin\Debug\Registration1.pdb
+C:\Users\Public\C#\Friends Project\Registration1\Registration1\obj\Debug\Registration1.csproj.AssemblyReference.cache
+C:\Users\Public\C#\Friends Project\Registration1\Registration1\obj\Debug\Registration1.Form1.resources
+C:\Users\Public\C#\Friends Project\Registration1\Registration1\obj\Debug\Registration1.Properties.Resources.resources
+C:\Users\Public\C#\Friends Project\Registration1\Registration1\obj\Debug\Registration1.csproj.GenerateResource.cache
+C:\Users\Public\C#\Friends Project\Registration1\Registration1\obj\Debug\Registration1.csproj.CoreCompileInputs.cache
+C:\Users\Public\C#\Friends Project\Registration1\Registration1\obj\Debug\Registration1.exe
+C:\Users\Public\C#\Friends Project\Registration1\Registration1\obj\Debug\Registration1.pdb
+C:\Users\Public\C#\Friends Project\Registration1\Registration1\obj\Debug\Loginpage.Registration1.resources

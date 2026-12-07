@@ -1,0 +1,223 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Public\\C#\\Libray Managenment\\Loginpage\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3B30AEB0-76C5-463A-9B1E-4123AF25847E}|Loginpage\\Loginpage.csproj|c:\\users\\public\\c#\\libray managenment\\loginpage\\loginpage\\admindashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3B30AEB0-76C5-463A-9B1E-4123AF25847E}|Loginpage\\Loginpage.csproj|solutionrelative:loginpage\\admindashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3B30AEB0-76C5-463A-9B1E-4123AF25847E}|Loginpage\\Loginpage.csproj|C:\\Users\\Public\\C#\\Libray Managenment\\Loginpage\\loginpage\\admindashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{3B30AEB0-76C5-463A-9B1E-4123AF25847E}|Loginpage\\Loginpage.csproj|solutionrelative:loginpage\\admindashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3B30AEB0-76C5-463A-9B1E-4123AF25847E}|Loginpage\\Loginpage.csproj|C:\\Users\\Public\\C#\\Libray Managenment\\Loginpage\\loginpage\\bookportal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3B30AEB0-76C5-463A-9B1E-4123AF25847E}|Loginpage\\Loginpage.csproj|solutionrelative:loginpage\\bookportal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3B30AEB0-76C5-463A-9B1E-4123AF25847E}|Loginpage\\Loginpage.csproj|C:\\Users\\Public\\C#\\Libray Managenment\\Loginpage\\loginpage\\bookportal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{3B30AEB0-76C5-463A-9B1E-4123AF25847E}|Loginpage\\Loginpage.csproj|solutionrelative:loginpage\\bookportal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3B30AEB0-76C5-463A-9B1E-4123AF25847E}|Loginpage\\Loginpage.csproj|C:\\Users\\Public\\C#\\Libray Managenment\\Loginpage\\loginpage\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{3B30AEB0-76C5-463A-9B1E-4123AF25847E}|Loginpage\\Loginpage.csproj|solutionrelative:loginpage\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3B30AEB0-76C5-463A-9B1E-4123AF25847E}|Loginpage\\Loginpage.csproj|C:\\Users\\Public\\C#\\Libray Managenment\\Loginpage\\loginpage\\adminbook.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{3B30AEB0-76C5-463A-9B1E-4123AF25847E}|Loginpage\\Loginpage.csproj|solutionrelative:loginpage\\adminbook.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3B30AEB0-76C5-463A-9B1E-4123AF25847E}|Loginpage\\Loginpage.csproj|C:\\Users\\Public\\C#\\Libray Managenment\\Loginpage\\loginpage\\registration1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3B30AEB0-76C5-463A-9B1E-4123AF25847E}|Loginpage\\Loginpage.csproj|solutionrelative:loginpage\\registration1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3B30AEB0-76C5-463A-9B1E-4123AF25847E}|Loginpage\\Loginpage.csproj|C:\\Users\\Public\\C#\\Libray Managenment\\Loginpage\\loginpage\\studentdashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{3B30AEB0-76C5-463A-9B1E-4123AF25847E}|Loginpage\\Loginpage.csproj|solutionrelative:loginpage\\studentdashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3B30AEB0-76C5-463A-9B1E-4123AF25847E}|Loginpage\\Loginpage.csproj|C:\\Users\\Public\\C#\\Libray Managenment\\Loginpage\\loginpage\\libarian.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{3B30AEB0-76C5-463A-9B1E-4123AF25847E}|Loginpage\\Loginpage.csproj|solutionrelative:loginpage\\libarian.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3B30AEB0-76C5-463A-9B1E-4123AF25847E}|Loginpage\\Loginpage.csproj|C:\\Users\\Public\\C#\\Libray Managenment\\Loginpage\\loginpage\\registration1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{3B30AEB0-76C5-463A-9B1E-4123AF25847E}|Loginpage\\Loginpage.csproj|solutionrelative:loginpage\\registration1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3B30AEB0-76C5-463A-9B1E-4123AF25847E}|Loginpage\\Loginpage.csproj|C:\\Users\\Public\\C#\\Libray Managenment\\Loginpage\\loginpage\\studentdashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3B30AEB0-76C5-463A-9B1E-4123AF25847E}|Loginpage\\Loginpage.csproj|solutionrelative:loginpage\\studentdashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3B30AEB0-76C5-463A-9B1E-4123AF25847E}|Loginpage\\Loginpage.csproj|C:\\Users\\Public\\C#\\Libray Managenment\\Loginpage\\loginpage\\adminbook.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3B30AEB0-76C5-463A-9B1E-4123AF25847E}|Loginpage\\Loginpage.csproj|solutionrelative:loginpage\\adminbook.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3B30AEB0-76C5-463A-9B1E-4123AF25847E}|Loginpage\\Loginpage.csproj|C:\\Users\\Public\\C#\\Libray Managenment\\Loginpage\\loginpage\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3B30AEB0-76C5-463A-9B1E-4123AF25847E}|Loginpage\\Loginpage.csproj|solutionrelative:loginpage\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Bookportal.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Public\\C#\\Libray Managenment\\Loginpage\\Loginpage\\Bookportal.cs",
+              "RelativeDocumentMoniker": "Loginpage\\Bookportal.cs",
+              "ToolTip": "C:\\Users\\Public\\C#\\Friends Project\\Loginpage\\Loginpage\\Bookportal.cs [Design]",
+              "RelativeToolTip": "..\\..\\Friends Project\\Loginpage\\Loginpage\\Bookportal.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T16:54:21.074Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Registration1.cs",
+              "DocumentMoniker": "C:\\Users\\Public\\C#\\Libray Managenment\\Loginpage\\Loginpage\\Registration1.cs",
+              "RelativeDocumentMoniker": "Loginpage\\Registration1.cs",
+              "ToolTip": "C:\\Users\\Public\\C#\\Libray Managenment\\Loginpage\\Loginpage\\Registration1.cs",
+              "RelativeToolTip": "Loginpage\\Registration1.cs",
+              "ViewState": "AgIAACwAAAAAAAAAAAAIwDEAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T10:37:26.298Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Public\\C#\\Libray Managenment\\Loginpage\\Loginpage\\Form1.cs",
+              "RelativeDocumentMoniker": "Loginpage\\Form1.cs",
+              "ToolTip": "C:\\Users\\Public\\C#\\Friends Project\\Loginpage\\Loginpage\\Form1.cs [Design]",
+              "RelativeToolTip": "..\\..\\Friends Project\\Loginpage\\Loginpage\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T10:19:47.352Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Bookportal.cs",
+              "DocumentMoniker": "C:\\Users\\Public\\C#\\Libray Managenment\\Loginpage\\Loginpage\\Bookportal.cs",
+              "RelativeDocumentMoniker": "Loginpage\\Bookportal.cs",
+              "ToolTip": "C:\\Users\\Public\\C#\\Libray Managenment\\Loginpage\\Loginpage\\Bookportal.cs",
+              "RelativeToolTip": "Loginpage\\Bookportal.cs",
+              "ViewState": "AgIAAD4AAAAAAAAAAAAgwEMAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T17:49:40.862Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AdminDashboard.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Public\\C#\\Libray Managenment\\Loginpage\\Loginpage\\AdminDashboard.cs",
+              "RelativeDocumentMoniker": "Loginpage\\AdminDashboard.cs",
+              "ToolTip": "C:\\Users\\Public\\C#\\Libray Managenment\\Loginpage\\Loginpage\\AdminDashboard.cs [Design]",
+              "RelativeToolTip": "Loginpage\\AdminDashboard.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T17:15:20.092Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AdminDashboard.cs",
+              "DocumentMoniker": "C:\\Users\\Public\\C#\\Libray Managenment\\Loginpage\\Loginpage\\AdminDashboard.cs",
+              "RelativeDocumentMoniker": "Loginpage\\AdminDashboard.cs",
+              "ToolTip": "C:\\Users\\Public\\C#\\Libray Managenment\\Loginpage\\Loginpage\\AdminDashboard.cs",
+              "RelativeToolTip": "Loginpage\\AdminDashboard.cs",
+              "ViewState": "AgIAAHwAAAAAAAAAAAAkwOAAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T15:08:44.606Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AdminBook.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Public\\C#\\Libray Managenment\\Loginpage\\Loginpage\\AdminBook.cs",
+              "RelativeDocumentMoniker": "Loginpage\\AdminBook.cs",
+              "ToolTip": "C:\\Users\\Public\\C#\\Friends Project\\Loginpage\\Loginpage\\AdminBook.cs [Design]",
+              "RelativeToolTip": "..\\..\\Friends Project\\Loginpage\\Loginpage\\AdminBook.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T11:08:17.243Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Libarian.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Public\\C#\\Libray Managenment\\Loginpage\\Loginpage\\Libarian.cs",
+              "RelativeDocumentMoniker": "Loginpage\\Libarian.cs",
+              "ToolTip": "C:\\Users\\Public\\C#\\Friends Project\\Loginpage\\Loginpage\\Libarian.cs [Design]",
+              "RelativeToolTip": "..\\..\\Friends Project\\Loginpage\\Loginpage\\Libarian.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-21T05:39:04.195Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Registration1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Public\\C#\\Libray Managenment\\Loginpage\\Loginpage\\Registration1.cs",
+              "RelativeDocumentMoniker": "Loginpage\\Registration1.cs",
+              "ToolTip": "C:\\Users\\Public\\C#\\Friends Project\\Loginpage\\Loginpage\\Registration1.cs [Design]",
+              "RelativeToolTip": "..\\..\\Friends Project\\Loginpage\\Loginpage\\Registration1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T10:37:23.539Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Studentdashboard.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Public\\C#\\Libray Managenment\\Loginpage\\Loginpage\\Studentdashboard.cs",
+              "RelativeDocumentMoniker": "Loginpage\\Studentdashboard.cs",
+              "ToolTip": "C:\\Users\\Public\\C#\\Friends Project\\Loginpage\\Loginpage\\Studentdashboard.cs [Design]",
+              "RelativeToolTip": "..\\..\\Friends Project\\Loginpage\\Loginpage\\Studentdashboard.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T16:46:50.593Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Studentdashboard.cs",
+              "DocumentMoniker": "C:\\Users\\Public\\C#\\Libray Managenment\\Loginpage\\Loginpage\\Studentdashboard.cs",
+              "RelativeDocumentMoniker": "Loginpage\\Studentdashboard.cs",
+              "ToolTip": "C:\\Users\\Public\\C#\\Libray Managenment\\Loginpage\\Loginpage\\Studentdashboard.cs",
+              "RelativeToolTip": "Loginpage\\Studentdashboard.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAADwv0QAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T16:48:47Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "AdminBook.cs",
+              "DocumentMoniker": "C:\\Users\\Public\\C#\\Libray Managenment\\Loginpage\\Loginpage\\AdminBook.cs",
+              "RelativeDocumentMoniker": "Loginpage\\AdminBook.cs",
+              "ToolTip": "C:\\Users\\Public\\C#\\Libray Managenment\\Loginpage\\Loginpage\\AdminBook.cs",
+              "RelativeToolTip": "Loginpage\\AdminBook.cs",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAYwDcAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T17:43:16.081Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\Public\\C#\\Libray Managenment\\Loginpage\\Loginpage\\Form1.cs",
+              "RelativeDocumentMoniker": "Loginpage\\Form1.cs",
+              "ToolTip": "C:\\Users\\Public\\C#\\Libray Managenment\\Loginpage\\Loginpage\\Form1.cs",
+              "RelativeToolTip": "Loginpage\\Form1.cs",
+              "ViewState": "AgIAAD0AAAAAAAAAAAAawBcAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T10:21:23.288Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
